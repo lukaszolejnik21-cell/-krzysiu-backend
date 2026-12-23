@@ -1,0 +1,13 @@
+{
+  "name": "krzysiu-private-backend",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "start": "node server.js",
+    "start:local": "node --env-file=.env server.js",
+    "check": "node --check server.js && node --check server.test.js",
+    "test": "node --test"
+  }
+}
